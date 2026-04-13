@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { projects, ProjectCategory } from "@/data/portfolioData";
 import { Button } from "@/components/ui/button";
 
-const categories: (ProjectCategory | "All")[] = ["All", "Angular", "Java", "AI", "Other"];
+const categories: (ProjectCategory | "All")[] = ["All", "Angular", "AI", "React", "Other"];
 
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState<ProjectCategory | "All">("All");
